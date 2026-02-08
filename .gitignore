@@ -1,0 +1,185 @@
+# ================================
+# Root .gitignore for WebApp Starter
+# ================================
+
+# ================================
+# SENSITIVE DATA (CRITICAL!)
+# ================================
+# Environment variables with secrets
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.test
+
+# Application properties with credentials
+application-local.properties
+application-dev.properties
+application-prod.properties
+application-*.properties
+
+# Main application.properties may contain sensitive data
+# Keep application.properties.example as template
+**/src/main/resources/application.properties
+**/src/test/resources/application.properties
+
+# But allow example files
+!**/application.properties.example
+
+# Database backups and dumps
+*.sql.gz
+*.dump
+backup/
+dumps/
+
+# SSL certificates and keys
+*.pem
+*.key
+*.crt
+*.p12
+*.jks
+*.keystore
+
+# ================================
+# DEPENDENCIES
+# ================================
+# Frontend
+node_modules/
+.pnp
+.pnp.js
+
+# Backend
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# ================================
+# BUILD OUTPUT
+# ================================
+# Frontend build
+dist/
+build/
+dist-ssr/
+*.tsbuildinfo
+
+# Backend build
+out/
+bin/
+
+# ================================
+# LOGS
+# ================================
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ================================
+# TESTING
+# ================================
+coverage/
+*.lcov
+.nyc_output
+
+# ================================
+# IDE & EDITORS
+# ================================
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Other
+*.swp
+*.swo
+*~
+.history/
+
+# ================================
+# OS SPECIFIC
+# ================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# ================================
+# DOCKER & CONTAINERS
+# ================================
+# Docker volumes data
+postgres_data/
+pgadmin_data/
+
+# Docker override files (for local development)
+docker-compose.override.yml
+
+# ================================
+# TEMPORARY FILES
+# ================================
+*.tmp
+*.temp
+*.cache
+*.bak
+*.swp
+
+# ================================
+# SECURITY
+# ================================
+# Secret files
+secrets/
+.secrets
+credentials.json
+service-account.json
+
+# ================================
+# PACKAGE MANAGERS
+# ================================
+# npm
+package-lock.json.bak
+
+# Maven
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+
+# ================================
+# CI/CD (if using secrets in files)
+# ================================
+# Keep CI/CD configs but ignore if they contain secrets
+# .github/
+# .gitlab-ci.yml
+
+# ================================
+# MISC
+# ================================
+.vite/

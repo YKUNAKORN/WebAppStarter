@@ -1,0 +1,41 @@
+# Backend - Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Backend - IDE
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+
+# Backend - Logs
+*.log
+logs/
+
+# Backend - OS
+.DS_Store
+Thumbs.db
+
+# Backend - Application Properties (do not commit passwords)
+application-local.properties
+application-dev.properties
+application-prod.properties
+application-*.properties
+
+# Backend - Environment Variables (CRITICAL!)
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.test
+
+# Backend - Security
+*.key
+*.pem
+*.crt
+*.jks
+*.keystore
